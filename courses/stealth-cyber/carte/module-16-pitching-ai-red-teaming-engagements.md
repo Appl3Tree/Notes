@@ -135,17 +135,7 @@ Fear-based selling erodes trust. Lead with expertise and demonstrated value. Pro
 
 #### Proposal Structure
 
-| Section                          | Content                                                                                                                               |
-| -------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------- |
-| 1. Executive Summary             | Their situation and needs (demonstrates you listened); proposed solution at high level; key outcomes; investment and timeline summary |
-| 2. Understanding of Requirements | Restate their goals, concerns, and success criteria in their own language; scope as discussed; constraints                            |
-| 3. Proposed Approach             | Methodology overview; phases and activities; explicit inclusions and exclusions                                                       |
-| 4. Deliverables                  | Report contents and format; whether a readout presentation is included; retesting provisions                                          |
-| 5. Team and Qualifications       | Who performs the work; relevant credentials; similar engagement experience                                                            |
-| 6. Timeline                      | Project phases with dates; dependencies and assumptions; delivery schedule                                                            |
-| 7. Investment                    | Pricing; payment terms; what is and is not included; options if applicable                                                            |
-| 8. Terms and Conditions          | Engagement terms; confidentiality; authorization requirements; liability and insurance                                                |
-| 9. Next Steps                    | How to proceed; open questions; proposal expiration date                                                                              |
+<table data-search="false"><thead><tr><th>Section</th><th>Content</th></tr></thead><tbody><tr><td>1. Executive Summary</td><td>Their situation and needs (demonstrates you listened); proposed solution at high level; key outcomes; investment and timeline summary</td></tr><tr><td>2. Understanding of Requirements</td><td>Restate their goals, concerns, and success criteria in their own language; scope as discussed; constraints</td></tr><tr><td>3. Proposed Approach</td><td>Methodology overview; phases and activities; explicit inclusions and exclusions</td></tr><tr><td>4. Deliverables</td><td>Report contents and format; whether a readout presentation is included; retesting provisions</td></tr><tr><td>5. Team and Qualifications</td><td>Who performs the work; relevant credentials; similar engagement experience</td></tr><tr><td>6. Timeline</td><td>Project phases with dates; dependencies and assumptions; delivery schedule</td></tr><tr><td>7. Investment</td><td>Pricing; payment terms; what is and is not included; options if applicable</td></tr><tr><td>8. Terms and Conditions</td><td>Engagement terms; confidentiality; authorization requirements; liability and insurance</td></tr><tr><td>9. Next Steps</td><td>How to proceed; open questions; proposal expiration date</td></tr></tbody></table>
 
 #### Writing Principles
 
@@ -342,3 +332,4 @@ Work backward from revenue targets to required pipeline volume at each stage. If
 Maintain business development activity even during full delivery periods: weekly content publishing, monthly networking, quarterly conference presence, ongoing relationship contact.
 
 ***
+
