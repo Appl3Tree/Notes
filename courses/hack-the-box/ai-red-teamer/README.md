@@ -1,5 +1,5 @@
 ---
-icon: robot
+icon: brain
 ---
 
 # AI Red Teamer

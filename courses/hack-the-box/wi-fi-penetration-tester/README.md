@@ -1,5 +1,5 @@
 ---
-icon: wifi
+icon: robot
 ---
 
 # Wi-Fi Penetration Tester

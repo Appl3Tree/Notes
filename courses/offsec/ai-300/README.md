@@ -4,7 +4,7 @@ description: >-
   (OSAI).
 ---
 
-# 🤖 AI-300
+# 🐺 AI-300
 
 {% hint style="success" %}
 Hack Responsibly.
