@@ -1,14 +1,12 @@
 # Module 1: Introduction to Red Teaming AI Systems
 
-## 1. Introduction to Red Teaming AI Systems
-
 AI red teaming applies penetration testing methodology to AI-integrated environments: agent systems, Retrieval-Augmented Generation (RAG) pipelines, model hosting platforms, and ML supply chains. Traditional infrastructure-focused techniques break down against these targets because AI systems generate probabilistic outputs, persist state through data rather than disk artifacts, and act autonomously through tool calls.
 
 {% hint style="info" %}
 Course video walkthroughs and manual output will not match learner terminal output exactly, since large language models (LLMs) generate responses probabilistically. Judge correctness by whether the outcome matches expectations, not by exact text match.
 {% endhint %}
 
-### 1.1. Advanced Red Teaming for AI-Integrated Environments Course Overview
+## 1.1. Advanced Red Teaming for AI-Integrated Environments Course Overview
 
 The course targets experienced penetration testers extending into AI-integrated environments and assumes OSCP/PEN-200 level skills (network enumeration, exploit development, host persistence, evasion). The LLM Red Teaming Learning Path is a recommended prerequisite covering LLM attack fundamentals.
 
@@ -38,11 +36,11 @@ By course completion, the learner should be able to:
 
 A small early-module weakness can become the pivot point for the entire capstone attack path, so weak findings should not be dismissed as low priority during enumeration.
 
-### 1.2. The AI Security Landscape
+## 1.2. The AI Security Landscape
 
 AI red team engagements typically exclude consumer chatbot services (no test authorization, rarely in scope) and instead target the enterprise AI attack surface: agent systems, RAG pipelines, model hosting platforms, supply chains, and orchestration frameworks. Compromising these systems influences decisions and actions, not just data, and AI agents amplify both attacker capability and defensive difficulty.
 
-#### 1.2.1. The Growing Role of AI and Its Security Implications
+### 1.2.1. The Growing Role of AI and Its Security Implications
 
 Key figures on AI adoption scale and risk exposure:
 
@@ -52,7 +50,7 @@ Key figures on AI adoption scale and risk exposure:
 
 Rising task success rates increase business willingness to delegate multi-step work to AI, lowering the marginal cost of complex tasks. Organizations not directly building AI still consume AI-generated code indirectly through vendor software and libraries. AI functions simultaneously as a security tool (triage, anomaly detection, malware analysis) and a security target with new attack surfaces; the same automation gains benefit both attackers and defenders.
 
-#### 1.2.2. Why AI Is a Different Class of Target
+### 1.2.2. Why AI Is a Different Class of Target
 
 LLM red teaming extends beyond conventional security into Responsible AI (RAI) principles.
 
@@ -79,7 +77,7 @@ Compromising a model or agent changes downstream decisions and actions at scale,
 | Persistence mechanism | Disk and process based     | Poisoned datasets, vector database entries, or long-term memory edits; survives container restarts and propagates into redeployments and fine-tuning                                                                                                                                      |
 | Action scope          | Manual or scripted actions | Autonomous agent actions (tool calls, ticket creation, emails, cloud actions); a single compromised prompt can generate large-scale malicious activity, as described in [Anthropic's report on code execution risk in MCP](https://www.anthropic.com/engineering/code-execution-with-mcp) |
 
-#### 1.2.3. Business Impact
+### 1.2.3. Business Impact
 
 AI-related breaches carry distinct financial, regulatory, and reputational exposure. Gartner projects 40% of AI-related data breaches will stem from cross-border generative AI misuse by 2027. IBM's 2025 Cost of a Data Breach report puts the global average breach cost at $4.44 million, with 16% of breaches now involving attacker use of AI tools.
 
@@ -98,7 +96,7 @@ Tesla's Autopilot and Full Self-Driving systems illustrate cascading impact from
 
 These questions convert technical findings (e.g., "unvalidated RAG ingestion") into business risk statements (e.g., potential injection of false contract terms causing regulatory penalties and a multi-month legal review), which drives budget allocation and remediation priority.
 
-#### 1.2.4. Emerging Frameworks for AI Red Teaming
+### 1.2.4. Emerging Frameworks for AI Red Teaming
 
 Three frameworks structure AI security assessment:
 
